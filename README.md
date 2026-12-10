@@ -8,17 +8,7 @@ https://noseydewdrop.com
 
 few of my projects. i made them all private because i don't only see similar ideas (we were gifted with thought, everyone can have similar ideas) but i see projects which are same at design and colour palette which i drew by hand. you can download on app store, use cli or buy items later on.
 
-**models i fine tune and run**<br>occupational health ai, fablemimi, damla.apple.py
-
-**agent infra i build everything with**<br>rabadon guards the agent, dewcontrol watches it, damla-buildinpublic-ai runs claude and chatgpt on one signal protocol, plotisserie sells the clis
-
-**little worlds that link to each other**<br>dewcade (ucuca, hamsilyon, jukebox, photobooth), the jukebox opens musical-improvisation-tool, its vocal room is vocalprint, peekabook, messageinabottle and sunflower come next
-
-**engines for hardware and geometry**<br>dewfpga, stitchu
-
-**data that finds things for you**<br>dewsletter, ir-globe, lulumelon, kisalafinuzunu, gymgyme, bandl
-
-| project | what it does | under the hood |
+| project | what it does | tech stack |
 |---|---|---|
 | [occupational health ai](https://noseydewdrop.com/) | clinical decision support for workplace doctors, b2b | medgemma, llama.cpp, fine tune, eval, synthetic data |
 | [damla.apple.py](https://noseydewdrop.com/) | my brand management system | multi-agent, retrieval, ocr, dewcam, video edit, python |
@@ -30,6 +20,12 @@ few of my projects. i made them all private because i don't only see similar ide
 | [rabadon](https://rabadon.noseydewdrop.com/) | catches your agent's mistake in the move that makes it, won't tell how! hahaaha | agent guardrails, cli |
 | [dewcontrol](https://noseydewdrop.com/) | every live claude and codex session in one panel | local and over ssh, reads session logs, mac |
 | [damla-buildinpublic-ai](https://noseydewdrop.com/) | my build in public engine | claude and chatgpt on one signal protocol, a headless agent on duty every 15 minutes |
+
+<details>
+<summary>more projects</summary>
+
+| project | what it does | tech stack |
+|---|---|---|
 | [vocalprint](https://nosey-dewdrop.github.io/vocalprint/) | your vocal range, tessitura and register break, nothing uploaded | yin pitch, browser dsp |
 | [lulumelon](https://nosey-dewdrop.github.io/lulumelon/) | what llms say about a brand | GEO, wilson interval, python cli |
 | [dewsletter](https://nosey-dewdrop.github.io/dewsletter/) | looks for a job and mails you, ats checker, hackathons, postal garden coming soon | deterministic matching |
@@ -46,3 +42,5 @@ few of my projects. i made them all private because i don't only see similar ide
 | [sunflower](https://noseydewdrop.com/projects/sunflower/) | pomodoro, a garden that grows while you focus, co-working desk, rework | swiftui, drawn by hand, ios |
 | [bandl](https://bandl.noseydewdrop.com/) | ankara value map, 30 min hackathon challenge, rework | statistics |
 | [moonlight](https://noseydewdrop.com/projects/moonlight/) | fortune telling tarot, horary, hand drawn, rework | astronomy api, claude api, some statistics, ios |
+
+</details>

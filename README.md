@@ -30,8 +30,6 @@ few of my projects. i made them all private because i don't only see similar ide
 <br>[adventcodendar](https://github.com/nosey-dewdrop/adventcodendar): a real world challenge behind every door, coming soon
 <br>[ladybug](https://github.com/nosey-dewdrop/ladybug): evaluation infrastructure for adventcodendar, coming soon
 <br>[messageinabottle](https://nosey-dewdrop.github.io/messageinabottle/): anonymous letters at sea, coming soon
-<br>[sunflower](https://noseydewdrop.com/projects/sunflower/): pomodoro, drawn by hand and with swiftui, ios, co-working garden coming soon
-<br>[bandl](https://bandl.noseydewdrop.com/): ankara value map, web
-<br>[moonlight](https://noseydewdrop.com/projects/moonlight/): fortune telling tarot, horary (astronomy api, claude api and some statistics), hand drawn, ios
-<br>[lingolingo](https://nosey-dewdrop.github.io/lingolingo/): speaking practice, recordings deleted right after, i used azure, ios
-<br>[linc-matik](https://lincmatik.noseydewdrop.com/): criticism simulator, llm wrapper, web
+<br>[sunflower](https://noseydewdrop.com/projects/sunflower/): pomodoro, drawn by hand and with swiftui, ios, co-working garden coming soon, rework
+<br>[bandl](https://bandl.noseydewdrop.com/): ankara value map, web, rework
+<br>[moonlight](https://noseydewdrop.com/projects/moonlight/): fortune telling tarot, horary (astronomy api, claude api and some statistics), hand drawn, ios, rework

@@ -10,7 +10,7 @@ few of my projects. i made them all private because i don't only see similar ide
 
 **models i fine tune and run**<br>occupational health ai, fablemimi, seviyorsevmiyor
 <br>**agent infra i build everything with**<br>rabadon guards the agent, dewcontrol watches it, damla.apple.py runs my media on it, plotisserie sells its clis
-<br>**little worlds that link to each other**<br>dewcade (ucuca, hamsi, jukebox, photobooth), the jukebox opens musical-improvisation-tool, its vocal room is vocalprint, peekabook, messageinabottle and sunflower come next
+<br>**little worlds that link to each other**<br>dewcade (ucuca, hamsilyon, jukebox, photobooth), the jukebox opens musical-improvisation-tool, its vocal room is vocalprint, peekabook, messageinabottle and sunflower come next
 <br>**engines for hardware and geometry**<br>dewfpga, stitchu
 <br>**data that finds things for you**<br>dewsletter, ir-globe, lulumelon, kisalafinuzunu, gymgyme, bandl
 
@@ -18,7 +18,7 @@ few of my projects. i made them all private because i don't only see similar ide
 - [damla.apple.py](https://noseydewdrop.com/), my brand management system, multi-agent, retrieval, ocr, dewcam, video edit, python
 - [plotisserie](https://noseydewdrop.com/), damla.apple.py's media market, clis, music clis (midi, transpose, render), prompts, skills, agent workflows, small tools free, big models coming soon
 - [fablemimi](https://noseydewdrop.com/), a tarot film studio in turkish and english, rider–waite story engine, flux, ltx, procedural animation, web
-- [dewcade](https://dewcade.noseydewdrop.com/), pixel art game world, webrtc voice and camera, ucuca, hamsi, jukebox, photobooth, chess, web, solitaire and piano jam coming soon
+- [dewcade](https://dewcade.noseydewdrop.com/), pixel art game world, webrtc voice and camera, ucuca, hamsilyon, jukebox, photobooth, chess, web, solitaire and piano jam coming soon
 - [stitchu](https://stitchu.noseydewdrop.com/), photo or prompt = flat + pattern, sewable, c++ and webassembly engine, web
 - [dewfpga](https://nosey-dewdrop.github.io/dewfpga/), SystemVerilog to Basys3, Apple Silicon, yosys, cli
 - [rabadon](https://rabadon.noseydewdrop.com/), catches your agent's mistake in the move that makes it, won't tell how! hahaaha, cli

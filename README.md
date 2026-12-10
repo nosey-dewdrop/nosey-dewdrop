@@ -10,7 +10,6 @@ few of my projects. i made them all private because i don't only see similar ide
 
 <br>[occupational health ai](https://noseydewdrop.com/): clinical decision support for workplace doctors, medgemma on llama.cpp, fine tune, eval, b2b, web
 <br>[damla.apple.py](https://noseydewdrop.com/): my brand management system, multi-agent, retrieval, ocr, dewcam, video edit, python
-<br>[plotisserie](https://noseydewdrop.com/): media market, the clis behind my tools, music clis (midi, transpose, render), video edit, prompts, skills, agent workflows, models, coming soon
 <br>[fablemimi](https://noseydewdrop.com/): rider–waite in turkish and english, flux, ltx, procedural animation, programmatic seo, web
 <br>[dewcade](https://dewcade.noseydewdrop.com/): pixel art game world, voice and camera over webrtc, ucuca, hamsi, jukebox, photobooth, chess, web
 <br>[stitchu](https://stitchu.noseydewdrop.com/): photo or prompt = flat + pattern, sewable, c++ → webassembly engine, web
@@ -31,6 +30,7 @@ few of my projects. i made them all private because i don't only see similar ide
 <br>[sunflower](https://noseydewdrop.com/projects/sunflower/): pomodoro, drawn by hand and with swiftui, ios, co-working garden coming soon
 <br>[lingolingo](https://nosey-dewdrop.github.io/lingolingo/): speaking practice, recordings deleted right after, i used azure, ios
 <br>[linc-matik](https://lincmatik.noseydewdrop.com/): criticism simulator, llm wrapper, web
+<br>[plotisserie](https://noseydewdrop.com/): media market, the clis behind my tools, music clis (midi, transpose, render), video edit, prompts, skills, agent workflows, models, coming soon
 <br>[peekabook](https://noseydewdrop.com/): read together, your bookshelf is your profile, coming soon
 <br>[messageinabottle](https://nosey-dewdrop.github.io/messageinabottle/): anonymous letters at sea, coming soon
 <br>[adventcodendar](https://github.com/nosey-dewdrop/adventcodendar): a real world challenge behind every door, coming soon

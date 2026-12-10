@@ -1,12 +1,8 @@
-🎀damla🦋
+🎀damla🦋 https://noseydewdrop.com
 
 i commit push so often, because i use virtual machines as well as my computer. i train models, fine tune models, sell cli. etc.
 
 cs student at bilkent, founder of noseydewdrop studio. i study *llm system design* and build the whole chain from idea to product myself, the models, the agent infra, the engines. i build to ship them.
-
-https://noseydewdrop.com
-
-few of my projects.
 
 | project | what it does | tech stack |
 |---|---|---|

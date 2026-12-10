@@ -6,7 +6,7 @@ cs student at bilkent, founder of noseydewdrop studio. i study *llm system desig
 
 https://noseydewdrop.com
 
-most of my repos are private. ideas are free, but my hand drawn designs and palettes kept getting copied. use them on the web, the app store or the cli, and soon buy from plotisserie.
+few of my projects. i made them all private because i don't only see similar ideas (we were gifted with thought, everyone can have similar ideas) but i see projects which are same at design and colour palette which i drew by hand. you can download on app store, use cli or buy items later on.
 
 **models i fine tune and run**<br>occupational health ai, fablemimi, seviyorsevmiyor
 <br>**agent infra i build everything with**<br>rabadon guards the agent, dewcontrol watches it, damla.apple.py runs my media on it, plotisserie sells its clis

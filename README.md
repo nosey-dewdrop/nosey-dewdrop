@@ -10,7 +10,9 @@ few of my projects. i made them all private because i don't only see similar ide
 
 <br>occupational health ai: clinical decision support for workplace doctors, medgemma on our own machines, fine tune, a rule engine as its safety net, b2b, web
 <br>tarot evreni: a tarot universe in turkish and english, 78 cards, programmatic seo, a video channel written from the site, web
-<br>[dewcade](https://dewcade.noseydewdrop.com/): a pixel art game world that happens to run on the web, two players join one room with a qr code, voice and camera over webrtc, a websocket relay, bitbybit, ucuca, boop, wiggle, and photo booth, jukebox, chess, sudoku, hamsi coming, web
+<br>[dewcade](https://dewcade.noseydewdrop.com/): a pixel art game world that happens to run on the web, rooms you join with a qr code, voice and camera over webrtc, a websocket relay, host-authoritative netcode, bots when you play alone, web
+<br>&nbsp;&nbsp;&nbsp;&nbsp;games: bitbybit (one board for two), ucuca (turkish word chain on the zemberek dictionary), boop (a nose-boop rally on a lily pond), wiggle (two caterpillar gardeners)
+<br>&nbsp;&nbsp;&nbsp;&nbsp;coming: hamsi from hamsilyon (daily turkish trivia, rarer answers dive deeper, server-signed runs), photobooth (four snaps, one strip, photos never leave your device), jukebox (pixel synth, 4-track step sequencer, a record shelf for everyone's tunes), chess (own rules engine and bot), sudoku (solve together or race)
 <br>damla.apple.py: my brand management system, my recordings turn into reels, longform, carousels and scripts, python
 <br>[stitchu](https://stitchu.noseydewdrop.com/): photo or prompt = flat + pattern, sewable, web 
 <br>[rabadon](https://rabadon.noseydewdrop.com/): catches your agent's mistake in the move that makes it, won't tell how! hahaaha, cli

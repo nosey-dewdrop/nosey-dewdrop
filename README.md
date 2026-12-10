@@ -8,6 +8,8 @@ https://noseydewdrop.com
 
 few of my projects. i made them all private because i don't only see similar ideas (we were gifted with thought, everyone can have similar ideas) but i see projects which are same at design and colour palette which i drew by hand. you can download on app store, use cli or buy items later on.
 
+<br>occupational health ai: clinical decision support for workplace doctors, medgemma on our own machines, fine tune, a rule engine as its safety net, b2b, web
+<br>tarot evreni: a tarot universe in turkish and english, 78 cards, programmatic seo, a video channel written from the site, web
 <br>[dewcade](https://dewcade.noseydewdrop.com/): a pixel art game world that happens to run on the web, bitbybit, ucuca, boop, wiggle, web
 <br>damla.apple.py: my brand management system, my recordings turn into reels, longform, carousels and scripts, python
 <br>[stitchu](https://stitchu.noseydewdrop.com/): photo or prompt = flat + pattern, sewable, web 

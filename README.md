@@ -10,7 +10,7 @@ few of my projects. i made them all private because i don't only see similar ide
 
 <br>occupational health ai: clinical decision support for workplace doctors, medgemma on our own machines, fine tune, a rule engine as its safety net, b2b, web
 <br>tarot evreni: a tarot universe in turkish and english, 78 cards, programmatic seo, a video channel written from the site, web
-<br>[dewcade](https://dewcade.noseydewdrop.com/): a pixel art game world that happens to run on the web, bitbybit, ucuca, boop, wiggle, web
+<br>[dewcade](https://dewcade.noseydewdrop.com/): a pixel art game world that happens to run on the web, two players join one room with a qr code, voice and camera over webrtc, a websocket relay, bitbybit, ucuca, boop, wiggle, and photo booth, jukebox, chess, sudoku, hamsi coming, web
 <br>damla.apple.py: my brand management system, my recordings turn into reels, longform, carousels and scripts, python
 <br>[stitchu](https://stitchu.noseydewdrop.com/): photo or prompt = flat + pattern, sewable, web 
 <br>[rabadon](https://rabadon.noseydewdrop.com/): catches your agent's mistake in the move that makes it, won't tell how! hahaaha, cli

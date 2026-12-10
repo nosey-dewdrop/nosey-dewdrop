@@ -6,7 +6,7 @@ cs student at bilkent, founder of noseydewdrop studio. i study *llm system desig
 
 https://noseydewdrop.com
 
-few of my projects. i made them all private because i don't only see similar ideas (we were gifted with thought, everyone can have similar ideas) but i see projects which are same at design and colour palette which i drew by hand. you can download on app store, use cli or buy items later on.
+few of my projects.
 
 | project | what it does | tech stack |
 |---|---|---|
@@ -36,3 +36,5 @@ few of my projects. i made them all private because i don't only see similar ide
 | [sunflower](https://noseydewdrop.com/projects/sunflower/) | pomodoro, a garden that grows while you focus, co-working desk, rework | swiftui, drawn by hand, ios |
 | [bandl](https://bandl.noseydewdrop.com/) | ankara value map, 30 min hackathon challenge, rework | statistics |
 | [moonlight](https://noseydewdrop.com/projects/moonlight/) | fortune telling tarot, horary, hand drawn, rework | astronomy api, claude api, some statistics, ios |
+
+i made them all private because i don't only see similar ideas (we were gifted with thought, everyone can have similar ideas) but i see projects which are same at design and colour palette which i drew by hand. you can download on app store, use cli or buy items later on.

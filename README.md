@@ -8,6 +8,12 @@ https://noseydewdrop.com
 
 few of my projects. i made them all private because i don't only see similar ideas (we were gifted with thought, everyone can have similar ideas) but i see projects which are same at design and colour palette which i drew by hand. you can download on app store, use cli or buy items later on.
 
+models i fine tune and run → occupational health ai, fablemimi, seviyorsevmiyor
+<br>agent infra i build everything with → rabadon guards the agent, dewcontrol watches it, damla.apple.py runs my media on it, plotisserie sells its clis
+<br>little worlds, linked to each other → dewcade (ucuca, hamsi, jukebox, photobooth), the jukebox opens musical-improvisation-tool, its vocal room is vocalprint, peekabook, messageinabottle and sunflower come next
+<br>engines for hardware and geometry → dewfpga, stitchu
+<br>data that finds things for you → dewsletter, ir-globe, lulumelon, kisalafinuzunu, gymgyme, bandl
+
 [occupational health ai](https://noseydewdrop.com/): clinical decision support for workplace doctors, medgemma on llama.cpp, fine tune, eval, synthetic data, b2b, web
 <br>[damla.apple.py](https://noseydewdrop.com/): my brand management system, multi-agent, retrieval, ocr, dewcam, video edit, python
 <br>[plotisserie](https://noseydewdrop.com/): damla.apple.py's media market, clis, music clis (midi, transpose, render), prompts, skills, agent workflows, small tools free, big models coming soon

@@ -2,11 +2,11 @@
 
 i commit push so often, because i use virtual machines as well as my computer. i train models, fine tune models, sell cli. etc.
 
-cs student at bilkent. i study *llm system design*. behind all my projects, i see layers, parted solutions, engines talking to each other and orchestration. not 50 different universes :=) to know what is worth building, you need to build hundreds of products, fail, learn, make new... that's how my life goes nowadays.
+cs student at bilkent, founder of noseydewdrop studio. i study *llm system design* and build the whole chain from idea to product myself, the models, the agent infra, the engines. i build to ship them.
 
 https://noseydewdrop.com
 
-few of my projects. i made them all private because i don't only see similar ideas (we were gifted with thought, everyone can have similar ideas) but i see projects which are same at design and colour palette which i drew by hand. you can download on app store, use cli or buy items later on.
+most of my repos are private. ideas are free, but my hand drawn designs and palettes kept getting copied. use them on the web, the app store or the cli, and soon buy from plotisserie.
 
 - **models i fine tune and run**, occupational health ai, fablemimi, seviyorsevmiyor
 - **agent infra i build everything with**, rabadon guards the agent, dewcontrol watches it, damla.apple.py runs my media on it, plotisserie sells its clis

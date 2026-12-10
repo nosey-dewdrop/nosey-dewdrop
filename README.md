@@ -1,11 +1,15 @@
 🎀damla🦋
 
+i commit push so often, because i use virtual machines as well as my computer. i train models, fine tune models, sell cli. etc.
+
 cs student at bilkent. i study *llm system design*. behind all my projects, i see layers, parted solutions, engines talking to each other and orchestration. not 50 different universes :=) to know what is worth building, you need to build hundreds of products, fail, learn, make new... that's how my life goes nowadays.
 
 https://noseydewdrop.com
 
 few of my projects. i made them all private because i don't only see similar ideas (we were gifted with thought, everyone can have similar ideas) but i see projects which are same at design and colour palette which i drew by hand. you can download on app store, use cli or buy items later on.
 
+<br>[dewcade](https://dewcade.noseydewdrop.com/): a pixel art game world that happens to run on the web, bitbybit, ucuca, boop, wiggle, web
+<br>damla.apple.py: my brand management system, my recordings turn into reels, longform, carousels and scripts, python
 <br>[stitchu](https://stitchu.noseydewdrop.com/): photo or prompt = flat + pattern, sewable, web 
 <br>[rabadon](https://rabadon.noseydewdrop.com/): catches your agent's mistake in the move that makes it, won't tell how! hahaaha, cli
 <br>[dewfpga](https://nosey-dewdrop.github.io/dewfpga/): SystemVerilog → Basys3, Apple Silicon, cli

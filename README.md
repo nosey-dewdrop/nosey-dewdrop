@@ -8,7 +8,7 @@ https://noseydewdrop.com
 
 few of my projects. i made them all private because i don't only see similar ideas (we were gifted with thought, everyone can have similar ideas) but i see projects which are same at design and colour palette which i drew by hand. you can download on app store, use cli or buy items later on.
 
-**models i fine tune and run**<br>occupational health ai, fablemimi, seviyorsevmiyor
+**models i fine tune and run**<br>occupational health ai, fablemimi, damla.apple.py
 <br>**agent infra i build everything with**<br>rabadon guards the agent, dewcontrol watches it, damla.apple.py runs my media on it, plotisserie sells its clis
 <br>**little worlds that link to each other**<br>dewcade (ucuca, hamsilyon, jukebox, photobooth), the jukebox opens musical-improvisation-tool, its vocal room is vocalprint, peekabook, messageinabottle and sunflower come next
 <br>**engines for hardware and geometry**<br>dewfpga, stitchu
